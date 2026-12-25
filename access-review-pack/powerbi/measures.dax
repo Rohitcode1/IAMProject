@@ -1,0 +1,65 @@
+-- Access review measures.
+-- Assumes: grants (fact), users, entitlements, applications, sod_rules (dims).
+
+Active Grants =
+CALCULATE(
+    COUNTROWS( grants ),
+    grants[status] = "active"
+)
+
+Dormant Grants =
+CALCULATE(
+    [Active Grants],
+    FILTER(
+        grants,
+        ISBLANK( grants[last_used_at] )
+            || DATEDIFF( grants[last_used_at], TODAY(), DAY ) >= 90
+    )
+)
+
+Dormant % =
+DIVIDE( [Dormant Grants], [Active Grants] )
+
+Privileged Grants =
+CALCULATE(
+    [Active Grants],
+    entitlements[sensitivity] = "privileged"
+)
+
+Privileged Unused 90d =
+CALCULATE(
+    [Privileged Grants],
+    FILTER(
+        grants,
+        ISBLANK( grants[last_used_at] )
+            || DATEDIFF( grants[last_used_at], TODAY(), DAY ) >= 90
+    )
+)
+
+Orphaned Grants =
+CALCULATE(
+    [Active Grants],
+    users[status] = "terminated"
+)
+
+SoD Conflicts =
+COUNTROWS( sod_conflicts )
+
+Grants Per User =
+DIVIDE( [Active Grants], DISTINCTCOUNT( users[user_id] ) )
+
+Average Grant Age (days) =
+AVERAGEX(
+    FILTER( grants, grants[status] = "active" ),
+    DATEDIFF( grants[granted_at], TODAY(), DAY )
+)
+
+Reviewer Completion % =
+DIVIDE(
+    CALCULATE( COUNTROWS( uar_worklist ), uar_worklist[reviewer_decision] <> "" ),
+    COUNTROWS( uar_worklist )
+)
+
+-- Conditional formatting helper: red when a manager's team holds orphaned access.
+Manager Has Orphans =
+IF( [Orphaned Grants] > 0, 1, 0 )

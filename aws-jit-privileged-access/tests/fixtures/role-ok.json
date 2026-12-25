@@ -1,0 +1,21 @@
+{
+  "RoleName": "JIT-Privileged-Access",
+  "MaxSessionDuration": 3600,
+  "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Principal": {"AWS": "arn:aws:iam::111122223333:role/IAM-Engineer"},
+        "Action": "sts:AssumeRole",
+        "Condition": {
+          "Bool": {"aws:MultiFactorAuthPresent": "true"},
+          "NumericLessThanEquals": {"aws:MultiFactorAuthAge": "3600"},
+          "StringEquals": {"aws:PrincipalTag/team": "iam"},
+          "StringLike": {"aws:RequestTag/justification": "?*"},
+          "Null": {"aws:RequestTag/ticket": "false"}
+        }
+      }
+    ]
+  }
+}

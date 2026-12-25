@@ -1,0 +1,28 @@
+{
+  "Events": [
+    {
+      "EventId": "1",
+      "EventTime": "2026-12-25T03:00:00Z",
+      "EventName": "AssumeRole",
+      "CloudTrailEvent": "{\"eventTime\":\"2026-12-25T03:00:00Z\",\"eventName\":\"AssumeRole\",\"sourceIPAddress\":\"203.0.113.10\",\"userIdentity\":{\"arn\":\"arn:aws:sts::111122223333:assumed-role/IAM-Engineer/rohit\",\"sessionContext\":{\"attributes\":{\"mfaAuthenticated\":\"true\"}}},\"requestParameters\":{\"roleArn\":\"arn:aws:iam::111122223333:role/JIT-Privileged-Access\",\"roleSessionName\":\"rohit-incident\",\"durationSeconds\":3600,\"tags\":[{\"key\":\"justification\",\"value\":\"INC0012345 reset stuck IAM sync\"},{\"key\":\"ticket\",\"value\":\"INC0012345\"}]}}"
+    },
+    {
+      "EventId": "2",
+      "EventTime": "2026-12-24T22:00:00Z",
+      "EventName": "AssumeRole",
+      "CloudTrailEvent": "{\"eventTime\":\"2026-12-24T22:00:00Z\",\"eventName\":\"AssumeRole\",\"sourceIPAddress\":\"203.0.113.11\",\"userIdentity\":{\"arn\":\"arn:aws:sts::111122223333:assumed-role/IAM-Engineer/priya\",\"sessionContext\":{\"attributes\":{\"mfaAuthenticated\":\"true\"}}},\"requestParameters\":{\"roleArn\":\"arn:aws:iam::111122223333:role/JIT-Privileged-Access\",\"roleSessionName\":\"priya-migration\",\"durationSeconds\":900,\"tags\":[{\"key\":\"justification\",\"value\":\"CHG0099 schema migration\"},{\"key\":\"ticket\",\"value\":\"CHG0099\"}]}}"
+    },
+    {
+      "EventId": "3",
+      "EventTime": "2026-12-25T02:30:00Z",
+      "EventName": "AssumeRole",
+      "CloudTrailEvent": "{\"eventTime\":\"2026-12-25T02:30:00Z\",\"eventName\":\"AssumeRole\",\"sourceIPAddress\":\"198.51.100.7\",\"userIdentity\":{\"arn\":\"arn:aws:iam::111122223333:user/contractor\",\"sessionContext\":{\"attributes\":{\"mfaAuthenticated\":\"false\"}}},\"requestParameters\":{\"roleArn\":\"arn:aws:iam::111122223333:role/JIT-Privileged-Access\",\"roleSessionName\":\"contractor\",\"durationSeconds\":43200}}"
+    },
+    {
+      "EventId": "4",
+      "EventTime": "2026-12-25T02:40:00Z",
+      "EventName": "AssumeRole",
+      "CloudTrailEvent": "{\"eventTime\":\"2026-12-25T02:40:00Z\",\"eventName\":\"AssumeRole\",\"sourceIPAddress\":\"203.0.113.12\",\"userIdentity\":{\"arn\":\"arn:aws:sts::111122223333:assumed-role/IAM-Engineer/karan\",\"sessionContext\":{\"attributes\":{\"mfaAuthenticated\":\"true\"}}},\"requestParameters\":{\"roleArn\":\"arn:aws:iam::111122223333:role/Other-Role\",\"roleSessionName\":\"unrelated\",\"durationSeconds\":3600}}"
+    }
+  ]
+}

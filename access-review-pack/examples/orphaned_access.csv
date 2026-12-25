@@ -1,0 +1,27 @@
+user_id,user_name,email,status,termination_date,days_since_termination,application,entitlement_name,sensitivity,grant_id,granted_at,last_used
+U0076,Karan Bose,karan.bose76@example.com,terminated,2026-09-11,105,Splunk,Search-User,standard,GR00505,2026-04-17,2026-07-03
+U0076,Karan Bose,karan.bose76@example.com,terminated,2026-09-11,105,NetSuite,Viewer,standard,GR00507,2025-06-02,2026-07-07
+U0076,Karan Bose,karan.bose76@example.com,terminated,2026-09-11,105,Finance ERP,Journal-Approver,sensitive,GR00504,2026-04-23,2026-08-15
+U0076,Karan Bose,karan.bose76@example.com,terminated,2026-09-11,105,Okta Admin Console,Okta-App-Admin,privileged,GR00503,2025-04-22,2026-08-24
+U0076,Karan Bose,karan.bose76@example.com,terminated,2026-09-11,105,Jira,Jira-Admin,privileged,GR00506,2024-11-10,2026-10-07
+U0057,Zara Sethi,zara.sethi57@example.com,terminated,2026-09-14,102,Tableau,Viewer,standard,GR00500,2024-08-08,2026-07-28
+U0057,Zara Sethi,zara.sethi57@example.com,terminated,2026-09-14,102,Jira,Jira-User,standard,GR00501,2025-08-20,2026-07-11
+U0057,Zara Sethi,zara.sethi57@example.com,terminated,2026-09-14,102,Workday,Employee-Self-Service,standard,GR00502,2026-05-31,2026-10-29
+U0057,Zara Sethi,zara.sethi57@example.com,terminated,2026-09-14,102,Finance ERP,Payment-Release,privileged,GR00498,2026-04-18,2026-09-14
+U0057,Zara Sethi,zara.sethi57@example.com,terminated,2026-09-14,102,AWS Billing,Billing-Admin,privileged,GR00499,2025-01-18,2026-06-26
+U0019,Nisha Chopra,nisha.chopra19@example.com,terminated,2026-10-24,62,Confluence,Reader,standard,GR00490,2026-04-18,2026-09-12
+U0019,Nisha Chopra,nisha.chopra19@example.com,terminated,2026-10-24,62,AWS Production,AWS-ReadOnly,standard,GR00492,2025-04-06,2026-09-23
+U0019,Nisha Chopra,nisha.chopra19@example.com,terminated,2026-10-24,62,Okta Admin Console,Okta-ReadOnly-Admin,sensitive,GR00493,2025-12-27,2026-09-03
+U0019,Nisha Chopra,nisha.chopra19@example.com,terminated,2026-10-24,62,Finance ERP,Payment-Release,privileged,GR00491,2025-05-11,2026-06-21
+U0038,Rohit Iyer,rohit.iyer38@example.com,terminated,2026-10-30,56,AWS Billing,Billing-View,standard,GR00494,2024-12-28,2026-07-29
+U0038,Rohit Iyer,rohit.iyer38@example.com,terminated,2026-10-30,56,NetSuite,Viewer,standard,GR00495,2025-01-14,2026-09-08
+U0038,Rohit Iyer,rohit.iyer38@example.com,terminated,2026-10-30,56,AWS Production,AWS-PowerUser,sensitive,GR00496,2025-01-15,2026-11-20
+U0038,Rohit Iyer,rohit.iyer38@example.com,terminated,2026-10-30,56,Coupa,Approver,sensitive,GR00497,2026-03-08,2026-08-17
+U0114,Uma Pillai,uma.pillai114@example.com,terminated,2026-11-14,41,Figma,Editor,standard,GR00512,2026-01-12,2026-10-06
+U0114,Uma Pillai,uma.pillai114@example.com,terminated,2026-11-14,41,Snowflake,Write,sensitive,GR00514,2025-04-23,2026-07-20
+U0114,Uma Pillai,uma.pillai114@example.com,terminated,2026-11-14,41,GitHub Enterprise,Org-Owner,privileged,GR00513,2024-09-30,2026-07-18
+U0114,Uma Pillai,uma.pillai114@example.com,terminated,2026-11-14,41,Jira,Jira-Admin,privileged,GR00515,2026-04-28,2026-11-14
+U0095,Vikram Sheikh,vikram.sheikh95@example.com,terminated,2026-12-14,11,Zendesk,Agent,standard,GR00509,2024-09-08,2026-06-22
+U0095,Vikram Sheikh,vikram.sheikh95@example.com,terminated,2026-12-14,11,DocuSign,Sender,standard,GR00510,2026-02-07,2026-10-24
+U0095,Vikram Sheikh,vikram.sheikh95@example.com,terminated,2026-12-14,11,Confluence,Reader,standard,GR00511,2026-03-01,2026-08-17
+U0095,Vikram Sheikh,vikram.sheikh95@example.com,terminated,2026-12-14,11,Workday,HR-Admin,privileged,GR00508,2024-11-22,2026-09-15

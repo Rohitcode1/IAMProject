@@ -1,0 +1,7 @@
+action,email,first_name,last_name,department,title,manager_email,groups,employee_id,reason
+joiner,priya.nair@example.com,Priya,Nair,Finance,Financial Analyst,arun.mehta@example.com,Finance-Users;Okta-Everyone;PowerBI-Viewers,EMP1042,new hire 06 Jan
+joiner,imran.sheikh@example.com,Imran,Sheikh,Engineering,Backend Engineer,arun.mehta@example.com,Engineering-Users;Okta-Everyone;AWS-ReadOnly,EMP1043,new hire 06 Jan
+mover,neha.gupta@example.com,Neha,Gupta,Identity and Access Management,IAM Engineer,arun.mehta@example.com,Engineering-Users;IAM-Operators;Okta-Everyone,EMP0987,internal transfer from Finance
+mover,rahul.verma@example.com,Rahul,Verma,Sales,Sales Manager,arun.mehta@example.com,Sales-Users;Okta-Everyone,EMP0771,promotion
+leaver,sunita.rao@example.com,Sunita,Rao,Contracting,Contract Analyst,arun.mehta@example.com,,EMP0664,contract ended 31 Dec
+leaver,vikram.joshi@example.com,Vikram,Joshi,Support,Support Agent,arun.mehta@example.com,,EMP0512,resignation

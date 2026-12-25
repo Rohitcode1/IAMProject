@@ -1,0 +1,44 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AssumeTheJITRoleWithMFA",
+      "Effect": "Allow",
+      "Action": "sts:AssumeRole",
+      "Resource": "arn:aws:iam::111122223333:role/JIT-Privileged-Access",
+      "Condition": {
+        "Bool": {
+          "aws:MultiFactorAuthPresent": "true"
+        },
+        "NumericLessThanEquals": {
+          "aws:MultiFactorAuthAge": "3600"
+        }
+      }
+    },
+    {
+      "Sid": "TagTheSessionSoCloudTrailSaysWhy",
+      "Effect": "Allow",
+      "Action": "sts:TagSession",
+      "Resource": "arn:aws:iam::111122223333:role/JIT-Privileged-Access",
+      "Condition": {
+        "StringLike": {
+          "aws:RequestTag/justification": "?*"
+        },
+        "Null": {
+          "aws:RequestTag/ticket": "false"
+        }
+      }
+    },
+    {
+      "Sid": "DenyIfMFAIsMissing",
+      "Effect": "Deny",
+      "Action": "sts:AssumeRole",
+      "Resource": "arn:aws:iam::111122223333:role/JIT-Privileged-Access",
+      "Condition": {
+        "BoolIfExists": {
+          "aws:MultiFactorAuthPresent": "false"
+        }
+      }
+    }
+  ]
+}

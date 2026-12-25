@@ -1,0 +1,5 @@
+{
+  "role_name": "JIT-Privileged-Access",
+  "max_session_duration_seconds": 3600,
+  "notes": "One hour is the ceiling. The trust policy refuses longer sessions, and the guardrail check fails the build if anyone raises it."
+}

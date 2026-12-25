@@ -1,0 +1,6 @@
+rule_id,rule_name,entitlement_a,entitlement_b,risk
+SOD01,Finance ERP: AP-Clerk with Payment-Release,APP006-E1,APP006-E2,Create a payment and release it
+SOD02,Finance ERP: Journal-Approver with Payment-Release,APP006-E3,APP006-E2,Approve and release money
+SOD03,AWS: PowerUser with Billing-Admin,APP004-E2,APP005-E2,Change infrastructure and its billing
+SOD04,ServiceNow: Change-Approver with Admin,APP018-E2,APP018-E3,Approve and deploy the change
+SOD05,Okta: Super-Admin with HR-Admin,APP003-E2,APP002-E2,Change access and change employment records

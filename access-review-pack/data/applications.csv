@@ -1,0 +1,25 @@
+app_id,app_name,owner,criticality
+APP001,Salesforce,Sales,critical
+APP002,Workday,People,critical
+APP003,Okta Admin Console,Identity and Access Management,critical
+APP004,AWS Production,Engineering,critical
+APP005,AWS Billing,Finance,high
+APP006,Finance ERP,Finance,critical
+APP007,Power BI Service,Engineering,medium
+APP008,GitHub Enterprise,Engineering,high
+APP009,Jira,Engineering,medium
+APP010,Zendesk,Support,high
+APP011,Slack,People,medium
+APP012,Confluence,Engineering,low
+APP013,Coupa,Finance,high
+APP014,DocuSign,Sales,medium
+APP015,Snowflake,Engineering,high
+APP016,Tableau,Finance,medium
+APP017,BambooHR,People,high
+APP018,ServiceNow,Support,high
+APP019,CyberArk Vault,Identity and Access Management,critical
+APP020,Splunk,Support,medium
+APP021,NetSuite,Finance,high
+APP022,Figma,Engineering,low
+APP023,Zoom,People,low
+APP024,Datadog,Engineering,high
